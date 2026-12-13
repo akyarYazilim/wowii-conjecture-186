@@ -21,3 +21,16 @@ The conjecture fails because **4 + 11 = 15 < 16 = 12 + 2 × 2**.
 For each integer r ≥ 2, attach the same ears at (0,1) and (4r−1,4r) of the cycle on vertices 0 through 4r. The resulting planar subcubic graph has 4r+5 vertices and 4r+7 edges. The two sides of the conjecture are 4r+7 and 4r+8.
 
 The formal development uses Lean 4.36.0 and Mathlib v4.36.0. This research used AI assistance.
+
+## Verify the Lean sources
+
+With Elan installed, run:
+
+```sh
+git clone https://github.com/akyarYazilim/wowii-conjecture-186.git
+cd wowii-conjecture-186
+lake exe cache get
+lake build
+```
+
+[`WOWII186.lean`](WOWII186.lean) imports the complete formal development. See [the 13-vertex witness](WOWII186/Counterexample13.lean), [the infinite family](WOWII186/InfiniteFamily.lean), and [the universal bounds](WOWII186/GeneralBounds.lean).
