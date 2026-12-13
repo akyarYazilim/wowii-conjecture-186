@@ -2,6 +2,8 @@
 Lean-formalized counterexamples to Written on the Wall II Conjecture 186
 # A Lean-formalized refutation of WOWII Conjecture 186
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25149570.svg)](https://doi.org/10.5281/zenodo.25149570)
+
 A 13-vertex, 15-edge planar subcubic graph refutes [Written on the Wall II Conjecture 186](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/wowiiaii.pdf#page=108), announced on 8 August 2005. Both the neighborhood and set eccentricity are evaluated in the graph square.
 
 ## Counterexample
@@ -34,3 +36,7 @@ lake build
 ```
 
 [`WOWII186.lean`](WOWII186.lean) imports the complete formal development. See [the 13-vertex witness](WOWII186/Counterexample13.lean), [the infinite family](WOWII186/InfiniteFamily.lean), and [the universal bounds](WOWII186/GeneralBounds.lean).
+
+## Citation
+
+Akyar, Y. (2026). *A Lean-Formalized Refutation of Written on the Wall II Conjecture 186* (Version 1.0.0) [Computer software]. Zenodo. [10.5281/zenodo.25149570](https://doi.org/10.5281/zenodo.25149570).
